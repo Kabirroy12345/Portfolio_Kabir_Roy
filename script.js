@@ -243,54 +243,116 @@ const JOBS = [
   { org: 'IEEE OTCON 5.0',                 role: 'Research Presenter',                                      when: '2025' }
 ];
 
-/* Five real astronomical star formations with crisp vector celestia-plate geometry */
+/* Five real astronomical star formations with crisp celestial star-atlas line art */
 const FORMATIONS = [
   {
     name: 'Orion',
     stars: [
-      [0.100, 0.100], [0.685, 0.149], [0.549, 0.461], [0.471, 0.503],
-      [0.374, 0.538], [0.237, 0.900], [0.900, 0.831]
+      [0.14, 0.14], [0.68, 0.18], [0.54, 0.47], [0.46, 0.51],
+      [0.37, 0.55], [0.24, 0.87], [0.84, 0.82]
     ],
     lines: [[0,1],[0,4],[1,2],[2,3],[3,4],[4,5],[2,6]],
     jobs: [0, 1, 3, 5, 6],
-    motif: '<circle cx="200" cy="150" r="112" fill="none" stroke="#8fcaff" stroke-width="0.6" stroke-dasharray="3 5"/><ellipse cx="200" cy="150" rx="145" ry="62" transform="rotate(-18 200 150)" fill="none" stroke="#ffffff" stroke-width="0.5"/>'
+    motif:
+      '<g fill="none" stroke-linecap="round" stroke-linejoin="round">' +
+      '<circle cx="200" cy="150" r="126" stroke="#8fcaff" stroke-width="0.65" stroke-dasharray="3 6" opacity="0.7"/>' +
+      '<circle cx="200" cy="150" r="108" stroke="#ffffff" stroke-width="0.4" opacity="0.45"/>' +
+      '<path d="M164 42 C178 24 218 24 232 44 C216 56 182 56 164 42 Z" stroke="#8fcaff" stroke-width="0.9"/>' +
+      '<path d="M98 58 C136 46 248 50 282 64" stroke="#ffffff" stroke-width="1.0"/>' +
+      '<path d="M98 58 C78 92 70 132 82 172 C104 152 132 146 154 152" stroke="#8fcaff" stroke-width="0.9"/>' +
+      '<path d="M282 64 C324 88 342 138 332 196" stroke="#ffffff" stroke-width="1.05"/>' +
+      '<path d="M282 64 C312 96 322 144 310 190" stroke="#8fcaff" stroke-width="0.75" stroke-dasharray="4 4"/>' +
+      '<path d="M276 68 L314 140 L292 174" stroke="#8fcaff" stroke-width="0.7"/>' +
+      '<path d="M148 156 L224 140 L248 238 L194 216 L132 252 Z" stroke="#ffffff" stroke-width="0.85" opacity="0.75"/>' +
+      '<path d="M188 150 L176 206 L186 218 L196 204 Z" stroke="#8fcaff" stroke-width="1.0"/>' +
+      '<path d="M62 42 L98 58 L74 28" stroke="#8fcaff" stroke-width="0.9"/>' +
+      '<line x1="60" y1="150" x2="340" y2="150" stroke="#8fcaff" stroke-width="0.4" stroke-dasharray="2 6" opacity="0.5"/>' +
+      '<line x1="200" y1="16" x2="200" y2="284" stroke="#8fcaff" stroke-width="0.4" stroke-dasharray="2 6" opacity="0.5"/>' +
+      '</g>'
   },
   {
     name: 'Vega',
     stars: [
-      [0.140, 0.160], [0.360, 0.420], [0.560, 0.340], [0.700, 0.820], [0.880, 0.560]
+      [0.16, 0.18], [0.37, 0.44], [0.56, 0.34], [0.70, 0.80], [0.86, 0.56]
     ],
     lines: [[0,1],[1,2],[2,3],[3,4],[1,3]],
     jobs: [0, 1, 2, 3, 4],
-    motif: '<circle cx="200" cy="150" r="95" fill="none" stroke="#8fcaff" stroke-width="0.6" stroke-dasharray="4 6"/><polygon points="200,32 308,150 200,268 92,150" fill="none" stroke="#ffffff" stroke-width="0.45"/>'
+    motif:
+      '<g fill="none" stroke-linecap="round" stroke-linejoin="round">' +
+      '<circle cx="200" cy="150" r="118" stroke="#8fcaff" stroke-width="0.65" stroke-dasharray="4 6" opacity="0.75"/>' +
+      '<circle cx="200" cy="150" r="82" stroke="#ffffff" stroke-width="0.55" opacity="0.55"/>' +
+      '<polygon points="200,26 220,126 324,150 220,174 200,274 180,174 76,150 180,126" stroke="#8fcaff" stroke-width="0.85" opacity="0.85"/>' +
+      '<polygon points="200,56 214,136 294,150 214,164 200,244 186,164 106,150 186,136" stroke="#ffffff" stroke-width="0.6" opacity="0.55"/>' +
+      '<path d="M84 96 C132 118 164 128 200 112 C236 128 268 118 316 96" stroke="#ffffff" stroke-width="0.9"/>' +
+      '<path d="M98 118 C140 136 170 140 200 128 C230 140 260 136 302 118" stroke="#8fcaff" stroke-width="0.75"/>' +
+      '<path d="M122 142 C156 154 178 156 200 146 C222 156 244 154 278 142" stroke="#8fcaff" stroke-width="0.6" opacity="0.7"/>' +
+      '<circle cx="200" cy="150" r="22" stroke="#ffffff" stroke-width="0.8"/>' +
+      '</g>'
   },
   {
     name: 'Lyra',
     stars: [
-      [0.860, 0.120], [0.880, 0.440], [0.640, 0.620], [0.540, 0.400],
-      [0.356, 0.472], [0.210, 0.538], [0.100, 0.880]
+      [0.82, 0.14], [0.85, 0.44], [0.64, 0.62], [0.54, 0.40],
+      [0.37, 0.48], [0.22, 0.56], [0.14, 0.84]
     ],
     lines: [[0,1],[1,2],[2,3],[3,0],[3,4],[4,5],[5,6]],
     jobs: [0, 2, 3, 5, 6],
-    motif: '<ellipse cx="200" cy="150" rx="135" ry="96" fill="none" stroke="#8fcaff" stroke-width="0.6" stroke-dasharray="2 5"/><line x1="65" y1="150" x2="335" y2="150" stroke="#ffffff" stroke-width="0.4"/>'
+    motif:
+      '<g fill="none" stroke-linecap="round" stroke-linejoin="round">' +
+      '<ellipse cx="200" cy="150" rx="134" ry="102" stroke="#8fcaff" stroke-width="0.6" stroke-dasharray="3 6" opacity="0.65"/>' +
+      '<path d="M148 228 C122 198 116 144 128 96 C136 66 152 54 166 56 C150 82 146 132 158 176" stroke="#ffffff" stroke-width="1.1"/>' +
+      '<path d="M252 228 C278 198 284 144 272 96 C264 66 248 54 234 56 C250 82 254 132 242 176" stroke="#ffffff" stroke-width="1.1"/>' +
+      '<path d="M128 84 Q200 68 272 84" stroke="#8fcaff" stroke-width="1.2"/>' +
+      '<path d="M132 94 Q200 78 268 94" stroke="#ffffff" stroke-width="0.7" opacity="0.7"/>' +
+      '<path d="M146 202 C146 246 172 266 200 266 C228 266 254 246 254 202 C236 186 164 186 146 202 Z" stroke="#8fcaff" stroke-width="1.05"/>' +
+      '<circle cx="200" cy="226" r="16" stroke="#ffffff" stroke-width="0.75" opacity="0.8"/>' +
+      '<line x1="176" y1="84" x2="178" y2="196" stroke="#8fcaff" stroke-width="0.7"/>' +
+      '<line x1="188" y1="82" x2="189" y2="194" stroke="#ffffff" stroke-width="0.7"/>' +
+      '<line x1="200" y1="80" x2="200" y2="192" stroke="#8fcaff" stroke-width="0.85"/>' +
+      '<line x1="212" y1="82" x2="211" y2="194" stroke="#ffffff" stroke-width="0.7"/>' +
+      '<line x1="224" y1="84" x2="222" y2="196" stroke="#8fcaff" stroke-width="0.7"/>' +
+      '</g>'
   },
   {
     name: 'Sirius',
     stars: [
-      [0.880, 0.120], [0.609, 0.315], [0.328, 0.439], [0.852, 0.844], [0.110, 0.880]
+      [0.84, 0.16], [0.60, 0.34], [0.34, 0.46], [0.82, 0.82], [0.16, 0.84]
     ],
     lines: [[0,1],[1,2],[2,4],[1,3]],
     jobs: [0, 1, 2, 3, 4],
-    motif: '<circle cx="200" cy="150" r="122" fill="none" stroke="#ffffff" stroke-width="0.45" stroke-dasharray="6 6"/><circle cx="200" cy="150" r="64" fill="none" stroke="#8fcaff" stroke-width="0.6"/>'
+    motif:
+      '<g fill="none" stroke-linecap="round" stroke-linejoin="round">' +
+      '<circle cx="200" cy="150" r="122" stroke="#ffffff" stroke-width="0.5" stroke-dasharray="6 6" opacity="0.55"/>' +
+      '<circle cx="200" cy="150" r="76" stroke="#8fcaff" stroke-width="0.65" opacity="0.65"/>' +
+      '<path d="M292 66 L320 56 L306 86 L318 112 L276 116 L248 136 L264 214 L298 242" stroke="#ffffff" stroke-width="1.05"/>' +
+      '<path d="M248 136 C210 124 166 128 132 152 L92 178 L78 238" stroke="#8fcaff" stroke-width="1.05"/>' +
+      '<path d="M132 152 L116 126 L90 112" stroke="#8fcaff" stroke-width="0.85"/>' +
+      '<path d="M248 136 L216 174 L168 184 L126 238" stroke="#ffffff" stroke-width="0.75" opacity="0.7"/>' +
+      '<circle cx="292" cy="70" r="24" stroke="#8fcaff" stroke-width="0.8" stroke-dasharray="3 4"/>' +
+      '<line x1="292" y1="34" x2="292" y2="106" stroke="#ffffff" stroke-width="0.75"/>' +
+      '<line x1="256" y1="70" x2="328" y2="70" stroke="#ffffff" stroke-width="0.75"/>' +
+      '<line x1="268" y1="46" x2="316" y2="94" stroke="#8fcaff" stroke-width="0.6"/>' +
+      '<line x1="316" y1="46" x2="268" y2="94" stroke="#8fcaff" stroke-width="0.6"/>' +
+      '</g>'
   },
   {
     name: 'Andromeda',
     stars: [
-      [0.890, 0.110], [0.679, 0.367], [0.755, 0.880], [0.327, 0.320], [0.100, 0.724]
+      [0.85, 0.14], [0.66, 0.38], [0.74, 0.85], [0.34, 0.34], [0.14, 0.72]
     ],
     lines: [[0,1],[1,2],[1,3],[3,4],[4,2]],
     jobs: [0, 1, 2, 3, 4],
-    motif: '<ellipse cx="200" cy="150" rx="152" ry="52" transform="rotate(24 200 150)" fill="none" stroke="#8fcaff" stroke-width="0.65"/><ellipse cx="200" cy="150" rx="100" ry="32" transform="rotate(24 200 150)" fill="none" stroke="#ffffff" stroke-width="0.45" stroke-dasharray="3 4"/>'
+    motif:
+      '<g fill="none" stroke-linecap="round" stroke-linejoin="round">' +
+      '<ellipse cx="200" cy="150" rx="154" ry="54" transform="rotate(-22 200 150)" stroke="#8fcaff" stroke-width="0.9"/>' +
+      '<ellipse cx="200" cy="150" rx="120" ry="40" transform="rotate(-22 200 150)" stroke="#ffffff" stroke-width="0.65" stroke-dasharray="5 5" opacity="0.75"/>' +
+      '<ellipse cx="200" cy="150" rx="82" ry="26" transform="rotate(-22 200 150)" stroke="#8fcaff" stroke-width="0.75" opacity="0.8"/>' +
+      '<ellipse cx="200" cy="150" rx="40" ry="13" transform="rotate(-22 200 150)" stroke="#ffffff" stroke-width="0.85"/>' +
+      '<path d="M76 206 C112 146 184 102 268 104 C310 105 338 118 344 134" stroke="#ffffff" stroke-width="0.95" opacity="0.8"/>' +
+      '<path d="M324 94 C288 154 216 198 132 196 C90 195 62 182 56 166" stroke="#8fcaff" stroke-width="0.95" opacity="0.8"/>' +
+      '<circle cx="200" cy="150" r="118" stroke="#ffffff" stroke-width="0.4" stroke-dasharray="2 7" opacity="0.45"/>' +
+      '<circle cx="200" cy="150" r="8" stroke="#ffffff" stroke-width="0.9"/>' +
+      '</g>'
   }
 ];
 
@@ -325,6 +387,7 @@ JOBS.forEach((job, i) => {
   const on = () => stars.forEach((s, n) => s.classList.toggle('on', n === i));
   hit.addEventListener('pointerenter', on);
   hit.addEventListener('focus', on);
+  hit.addEventListener('click', on);
   constStage.appendChild(star);
   stars.push(star);
 });
@@ -338,29 +401,35 @@ FORMATIONS.forEach((f, i) => {
 
 function constBox() {
   const r = constStage.getBoundingClientRect();
-  const padX = Math.min(170, r.width * 0.17);
-  const padY = Math.min(70, r.height * 0.11);
+  const padX = r.width < 680 ? Math.min(90, r.width * 0.12) : Math.min(250, r.width * 0.24);
+  const padY = Math.min(64, r.height * 0.12);
   const availW = Math.max(60, r.width - padX * 2);
   const availH = Math.max(60, r.height - padY * 2);
-  let w = availW, h = w * 0.75;
-  if (h > availH) { h = availH; w = h / 0.75; }
+  let w = availW, h = w * 0.74;
+  if (h > availH) { h = availH; w = h / 0.74; }
   return { x: (r.width - w) / 2, y: (r.height - h) / 2, w, h, sw: r.width, sh: r.height };
 }
 
 function layoutLabels(box) {
+  const f = FORMATIONS[formIndex];
+  const allPts = f.stars.map(pt => [box.x + pt[0] * box.w, box.y + pt[1] * box.h]);
+  const segs = f.lines.map(seg => [allPts[seg[0]], allPts[seg[1]]]);
   const placed = [];
   const order = stars.map((_, i) => i).sort((a, b) => pos[a].ty - pos[b].ty);
+  const centerX = box.x + box.w * 0.5;
 
   for (const i of order) {
     const el = stars[i].querySelector('.star-label');
-    const lw = el.offsetWidth, lh = el.offsetHeight;
+    const lw = el.offsetWidth || 160, lh = el.offsetHeight || 54;
     const sx = pos[i].tx, sy = pos[i].ty;
-    const gap = 16;
-    const sides = sx > box.sw / 2 ? ['left', 'right'] : ['right', 'left'];
+    const gap = 22;
+    // Radiate OUTWARD away from constellation center so labels sit in open sky, not across lines
+    const preferLeft = sx < centerX;
+    const sides = preferLeft ? ['left', 'right'] : ['right', 'left'];
 
     const cands = [];
     for (const side of sides) {
-      for (const dy of [0, -0.55, 0.55, -1.05, 1.05, -1.6, 1.6, -2.2, 2.2, -2.9, 2.9]) {
+      for (const dy of [0, -0.5, 0.5, -1.0, 1.0, -1.55, 1.55, -2.1, 2.1]) {
         cands.push({
           side,
           lx: side === 'right' ? sx + gap : sx - gap - lw,
@@ -368,28 +437,56 @@ function layoutLabels(box) {
         });
       }
     }
-    for (const dx of [0, -0.3, 0.3]) {
-      cands.push({ side: 'right', lx: sx - lw / 2 + dx * lw, ly: sy - lh - 20 });
-      cands.push({ side: 'right', lx: sx - lw / 2 + dx * lw, ly: sy + 20 });
+    for (const dx of [0, -0.35, 0.35]) {
+      cands.push({ side: preferLeft ? 'left' : 'right', lx: sx - lw / 2 + dx * lw, ly: sy - lh - 22 });
+      cands.push({ side: preferLeft ? 'left' : 'right', lx: sx - lw / 2 + dx * lw, ly: sy + 22 });
     }
 
-    const overlapArea = c => placed.reduce((sum, p) => {
-      const ox = Math.min(c.lx + lw, p.x + p.w) - Math.max(c.lx, p.x);
-      const oy = Math.min(c.ly + lh, p.y + p.h) - Math.max(c.ly, p.y);
-      return sum + (ox > 0 && oy > 0 ? ox * oy : 0);
-    }, 0);
+    const scoreCandidate = c => {
+      const pad = 8;
+      // 1. Overlap against previously placed labels (strict)
+      let score = placed.reduce((sum, p) => {
+        const ox = Math.min(c.lx + lw + pad, p.x + p.w + pad) - Math.max(c.lx - pad, p.x - pad);
+        const oy = Math.min(c.ly + lh + pad, p.y + p.h + pad) - Math.max(c.ly - pad, p.y - pad);
+        return sum + (ox > 0 && oy > 0 ? ox * oy * 140 : 0);
+      }, 0);
+
+      // 2. Overlap against ANY star dot
+      for (const [px, py] of allPts) {
+        if (px >= c.lx - 18 && px <= c.lx + lw + 18 && py >= c.ly - 18 && py <= c.ly + lh + 18) {
+          score += 9000;
+        }
+      }
+
+      // 3. Intersections with constellation lines (keep lines crystal-clear!)
+      for (const [[ax, ay], [bx, by]] of segs) {
+        for (let k = 1; k < 10; k++) {
+          const t = k / 10;
+          const qx = ax + (bx - ax) * t;
+          const qy = ay + (by - ay) * t;
+          if (qx >= c.lx - 6 && qx <= c.lx + lw + 6 && qy >= c.ly - 6 && qy <= c.ly + lh + 6) {
+            score += 2400;
+          }
+        }
+      }
+
+      // 4. Mild preference for keeping label close to its own star & outward side
+      const cx = c.lx + lw / 2, cy = c.ly + lh / 2;
+      score += Math.hypot(cx - sx, cy - sy) * 0.6;
+      if ((preferLeft && c.side !== 'left') || (!preferLeft && c.side !== 'right')) score += 120;
+      return score;
+    };
 
     let best = null, bestScore = Infinity;
     for (const c of cands) {
-      if (c.lx < 2 || c.lx + lw > box.sw - 2 || c.ly < 2 || c.ly + lh > box.sh - 2) continue;
-      const score = overlapArea(c);
-      if (score === 0) { best = c; break; }
-      if (score < bestScore) { bestScore = score; best = c; }
+      if (c.lx < 8 || c.lx + lw > box.sw - 8 || c.ly < 6 || c.ly + lh > box.sh - 6) continue;
+      const sc = scoreCandidate(c);
+      if (sc < bestScore) { bestScore = sc; best = c; }
     }
     if (!best) {
       best = { ...cands[0] };
-      best.lx = Math.max(2, Math.min(best.lx, box.sw - lw - 2));
-      best.ly = Math.max(2, Math.min(best.ly, box.sh - lh - 2));
+      best.lx = Math.max(8, Math.min(best.lx, box.sw - lw - 8));
+      best.ly = Math.max(6, Math.min(best.ly, box.sh - lh - 6));
     }
 
     placed.push({ x: best.lx, y: best.ly, w: lw, h: lh });

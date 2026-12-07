@@ -1,9 +1,7 @@
-TODO: Place your downloadable report files in this folder to match the links in index.html:
+Hosted downloadable portfolio reports & architecture blueprints (referenced in index.html under #reports):
 
-- reports/ieee-otcon-5-paper.pdf           (TX-001)
-- reports/asthmai-fairness-report.pdf      (TX-002)
-- reports/oee-star-schema-report.docx      (TX-003)
-- reports/drdo-hyperledger-architecture.png (TX-004)
-
-If you remove or add rows in index.html under #reports, remember to update the packet counter
-("Signal lock · 04 packets").
+- TX-001: Official Technical Resume PDF (linked to Kabirroy12345/Updated_Resume)
+- TX-002: reports/chain-of-command-architecture.pdf (SEED Hackathon 2026 Brief 02 system blueprint)
+- TX-003: AsthmAI Ensemble & SHAP Fairness Report (linked to Kabirroy12345/ML_model_aasthma)
+- TX-004: Manufacturing OEE Star Schema Specification (linked to Kabirroy12345/Power_BI_Project)
+- TX-005: reports/drdo-hyperledger-architecture.svg (DRDO multi-host Hyperledger Fabric blueprint)
