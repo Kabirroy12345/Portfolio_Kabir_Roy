@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kabir Roy</title>
+  <meta name="description" content="Kabir Roy — B.Tech Computer Science and Engineering undergraduate at VIT Bhopal University focusing on Data Science &amp; Data Analytics.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@300;400;500&family=JetBrains+Mono:wght@300;400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="loading">
+
+  <a class="skip-link" href="#about">Skip to content</a>
+
+  <canvas id="sky-canvas"></canvas>
+  <div id="sky-fallback"></div>
+  <div class="vignette"></div>
+
+  <!-- ============ Launch sequence preloader ============ -->
+  <div class="preloader" id="preloader">
+    <div class="pre-inner">
+      <p class="pre-mark">Kabir Roy</p>
+      <div class="pre-rule"><span id="pre-bar-fill"></span></div>
+      <div class="pre-foot">
+        <span class="pre-status" id="pre-status">Systems check</span>
+        <span class="pre-count" id="pre-count">00</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Targeting reticle cursor -->
+  <div class="cursor-dot" id="cursor-dot"></div>
+  <div class="reticle" id="reticle"><i></i><i></i><i></i><i></i></div>
+
+  <div class="scroll-rail"><i></i></div>
+
+  <header class="site-header">
+    <nav class="nav-inner" aria-label="Primary">
+      <a class="logo" href="#top">Kabir</a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#reports">Reports</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#skills">Skills</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="top">
+
+    <!-- ============ Hero ============ -->
+    <section class="hero-pin" id="hero-pin">
+      <div class="hero-stage">
+        <div class="hero-inner">
+          <div class="hero-tag"><i></i>Personal portfolio</div>
+
+          <div class="hero-name-wrap" id="hero-name-wrap">
+            <h1 class="hero-name" id="hero-name" data-text="Kabir Roy"></h1>
+
+            <div class="name-sat" id="name-sat" aria-hidden="true">
+              <svg viewBox="0 0 100 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="2"  y="22" width="30" height="16" rx="1.5" fill="#1e3f8f" stroke="#8fcaff" stroke-width="1.2"/>
+                <line x1="12" y1="22" x2="12" y2="38" stroke="#8fcaff" stroke-width="0.8"/>
+                <line x1="22" y1="22" x2="22" y2="38" stroke="#8fcaff" stroke-width="0.8"/>
+                <rect x="68" y="22" width="30" height="16" rx="1.5" fill="#1e3f8f" stroke="#8fcaff" stroke-width="1.2"/>
+                <line x1="78" y1="22" x2="78" y2="38" stroke="#8fcaff" stroke-width="0.8"/>
+                <line x1="88" y1="22" x2="88" y2="38" stroke="#8fcaff" stroke-width="0.8"/>
+                <line x1="32" y1="30" x2="40" y2="30" stroke="#cddffa" stroke-width="1.6"/>
+                <line x1="60" y1="30" x2="68" y2="30" stroke="#cddffa" stroke-width="1.6"/>
+                <rect x="40" y="20" width="20" height="20" rx="2.5" fill="#dbe6f7" stroke="#ffffff" stroke-width="1.2"/>
+                <rect x="44" y="24" width="12" height="6" rx="1" fill="#3b86ff"/>
+                <ellipse cx="50" cy="14" rx="8" ry="4" fill="#eef4ff" stroke="#ffffff" stroke-width="1"/>
+                <line x1="50" y1="18" x2="50" y2="21" stroke="#ffffff" stroke-width="1.4"/>
+              </svg>
+            </div>
+          </div>
+
+          <p class="hero-lead">Data Science &middot; Data Analytics &middot; Cloud &amp; Distributed Systems</p>
+        </div>
+        <div class="scroll-cue"><span>Scroll</span><i></i></div>
+      </div>
+    </section>
+
+    <!-- ============ About ============ -->
+    <section class="section" id="about">
+      <div class="about-grid">
+        <div class="reveal">
+          <div class="porthole-wrap" id="porthole-wrap">
+            <svg class="porthole-arc" viewBox="0 0 100 100" aria-hidden="true">
+              <circle cx="50" cy="50" r="48"></circle>
+            </svg>
+            <div class="porthole" id="porthole">
+              <div class="porthole-glass">
+                <img src="img/profile.jpg" alt="Portrait of Kabir Roy" class="me_pic">
+              </div>
+              <span class="porthole-sweep" aria-hidden="true"></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-body">
+          <h2 class="section-title reveal" data-delay="1">About Me</h2>
+
+          <div class="record reveal" data-delay="2">
+            <div class="record-row">
+              <span class="record-key">Name</span><span class="record-sep">:</span>
+              <span class="record-val">Kabir Roy</span>
+            </div>
+            <div class="record-row">
+              <span class="record-key">Institution</span><span class="record-sep">:</span>
+              <span class="record-val">VIT Bhopal University</span>
+            </div>
+            <div class="record-row">
+              <span class="record-key">Program</span><span class="record-sep">:</span>
+              <span class="record-val">B.Tech Computer Science and Engineering (2023&ndash;2027), CGPA 9.40</span>
+            </div>
+            <div class="record-row">
+              <span class="record-key">Focus</span><span class="record-sep">:</span>
+              <span class="record-val">Data Science &amp; Data Analytics</span>
+            </div>
+            <div class="record-row">
+              <span class="record-key">Interests</span><span class="record-sep">:</span>
+              <!-- TODO: Customize your personal interests -->
+              <span class="record-val">Applied ML, Data Visualization, Cybersecurity, Hackathons</span>
+            </div>
+            <div class="record-row">
+              <span class="record-key">Credentials</span><span class="record-sep">:</span>
+              <span class="record-val">AWS Certified Cloud Practitioner &middot; Oracle Certified Foundations Associate (Java) &middot; Ethnus MERN Full Stack (95/100) &middot; NPTEL Certifications</span>
+            </div>
+          </div>
+
+          <div class="social-card reveal" data-delay="3">
+            <!-- TODO: Update email if needed -->
+            <a href="mailto:rakeshkabir@gmail.com" aria-label="Email">
+              <svg class="stroked" viewBox="0 0 24 24" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="5" width="18" height="14" rx="2"></rect>
+                <path d="m3 7 9 6 9-6"></path>
+              </svg>
+            </a>
+            <a href="https://github.com/Kabirroy12345" target="_blank" rel="noopener" aria-label="GitHub">
+              <svg viewBox="0 0 496 512" xmlns="http://www.w3.org/2000/svg">
+                <path d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z"></path>
+              </svg>
+            </a>
+            <a href="https://www.linkedin.com/in/kabir-roy-01474527a/" target="_blank" rel="noopener" aria-label="LinkedIn">
+              <svg viewBox="0 0 448 512" xmlns="http://www.w3.org/2000/svg">
+                <path d="M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94 0 111.28 61.9 111.28 142.3V448z"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Projects: a system of 3D WebGL planets ============ -->
+    <section class="section" id="projects">
+      <h2 class="section-title reveal" data-delay="1">Projects</h2>
+
+      <div class="system">
+
+        <a class="planet-card reveal" href="https://github.com/Kabirroy12345/Project-Management-Tool" target="_blank" rel="noopener"
+           style="--glow:rgba(26,159,120,.45); --size:146px; --fallback:#1a9f78; --ring:#2a78d6">
+          <div class="planet-slot" data-world="p-flow"></div>
+          <p class="planet-name">ProjectFlow Pro</p>
+          <div class="planet-info">
+            <span class="planet-drop"></span><span class="planet-rule"></span>
+            <div class="planet-readout">
+              <p class="planet-desc">MERN-stack project management tool with boards, roles and workflow tracking. Ethnus final project.</p>
+              <span class="planet-cta">View project</span>
+            </div>
+          </div>
+        </a>
+
+        <a class="planet-card reveal" data-delay="1" href="https://github.com/Kabirroy12345/BuildMath" target="_blank" rel="noopener"
+           style="--glow:rgba(238,98,70,.45); --size:170px; --fallback:#c7ab94">
+          <div class="planet-slot" data-world="p-math"></div>
+          <p class="planet-name">BuildMath</p>
+          <div class="planet-info">
+            <span class="planet-drop"></span><span class="planet-rule"></span>
+            <div class="planet-readout">
+              <p class="planet-desc">Astro-based construction calculator and interactive cost-guide website.</p>
+              <span class="planet-cta">View app</span>
+            </div>
+          </div>
+        </a>
+
+        <a class="planet-card reveal" data-delay="2" href="https://github.com/Kabirroy12345/hopstop-ibmz" target="_blank" rel="noopener"
+           style="--glow:rgba(90,200,255,.5); --size:158px; --fallback:#1b6fa8; --ring:#7fe6ff">
+          <div class="planet-slot" data-world="p-hop"></div>
+          <p class="planet-name">HopStop</p>
+          <div class="planet-info">
+            <span class="planet-drop"></span><span class="planet-rule"></span>
+            <div class="planet-readout">
+              <p class="planet-desc">Real-time pre-settlement money-mule fraud interdiction on IBM Z &amp; LinuxONE using Snap ML / GBDT.</p>
+              <span class="planet-cta">View project</span>
+            </div>
+          </div>
+        </a>
+
+        <!-- TODO: Projects 4–6 populated from your GitHub repos — swap or edit freely -->
+        <a class="planet-card reveal" href="https://github.com/Kabirroy12345/ML_model_aasthma" target="_blank" rel="noopener"
+           style="--glow:rgba(160,165,170,.35); --size:132px; --fallback:#1c1c1e;">
+          <div class="planet-slot" data-world="p-asthma"></div>
+          <p class="planet-name">AsthmAI / HridyaVayu</p>
+          <div class="planet-info">
+            <span class="planet-drop"></span><span class="planet-rule"></span>
+            <div class="planet-readout">
+              <p class="planet-desc">6-model clinical stacking ensemble with SHAP explainability &amp; GINA guardrails (96.45% accuracy).</p>
+              <span class="planet-cta">View project</span>
+            </div>
+          </div>
+        </a>
+
+        <a class="planet-card reveal" data-delay="1" href="https://github.com/Kabirroy12345/Power_BI_Project" target="_blank" rel="noopener"
+           style="--glow:rgba(143,48,48,.55); --size:142px; --fallback:#5e0e0e; --ring:#f1d6d6">
+          <div class="planet-slot" data-world="p-oee"></div>
+          <p class="planet-name">Manufacturing OEE BI</p>
+          <div class="planet-info">
+            <span class="planet-drop"></span><span class="planet-rule"></span>
+            <div class="planet-readout">
+              <p class="planet-desc">Python/Pandas ETL to Kimball Star Schema &amp; Power BI DAX dashboard across 145,728 hourly logs.</p>
+              <span class="planet-cta">View project</span>
+            </div>
+          </div>
+        </a>
+
+        <a class="planet-card reveal" data-delay="2" href="https://github.com/Kabirroy12345/PulseSieve_AI_for_Medicine" target="_blank" rel="noopener"
+           style="--glow:rgba(218,4,99,.45); --size:150px; --fallback:#b3123f;">
+          <div class="planet-slot" data-world="p-pulse"></div>
+          <p class="planet-name">PulseSieve ECG</p>
+          <div class="planet-info">
+            <span class="planet-drop"></span><span class="planet-rule"></span>
+            <div class="planet-readout">
+              <p class="planet-desc">Uncertainty-aware single-lead ECG arrhythmia triage with SQI gating on 49,317 unseen MIT-BIH beats.</p>
+              <span class="planet-cta">View app</span>
+            </div>
+          </div>
+        </a>
+
+      </div>
+    </section>
+
+    <!-- ============ Reports: Deep Space Network ============ -->
+    <section class="section" id="reports">
+      <h2 class="section-title reveal" data-delay="1">Reports</h2>
+
+      <div class="dsn reveal" data-delay="2">
+
+        <div class="dsn-head">
+          <span class="dsn-tag">Deep Space Network</span>
+          <span class="dsn-head-rule"></span>
+          <!-- TODO: Update packet count if you add or remove rows -->
+          <span class="dsn-status"><i class="dsn-led"></i>Signal lock &middot; 04 packets</span>
+        </div>
+
+        <div class="dsn-list">
+
+          <!-- TODO: Replace with your IEEE OTCON 5.0 research paper PDF, title, abstract & page count -->
+          <a class="dsn-row" href="reports/ieee-otcon-5-paper.pdf" target="_blank" rel="noopener" style="--sig:100%">
+            <span class="dsn-id">TX&#8209;001</span>
+            <span class="dsn-body">
+              <span class="dsn-name">IEEE OTCON 5.0 Research Paper</span>
+              <span class="dsn-desc"><span>Peer-reviewed research presented at IEEE OTCON 5.0 &mdash; experimental methodology, model benchmarks, and empirical validation.</span></span>
+            </span>
+            <span class="dsn-wave" aria-hidden="true"></span>
+            <span class="dsn-meta">
+              <span class="dsn-sig" aria-hidden="true"><i></i></span>
+              <span class="dsn-fmt">PDF &middot; 6p</span>
+            </span>
+            <span class="dsn-cta">Downlink <i>&#8594;</i></span>
+          </a>
+
+          <!-- TODO: Place AsthmAI report file in /reports or replace -->
+          <a class="dsn-row" href="reports/asthmai-fairness-report.pdf" target="_blank" rel="noopener" style="--sig:86%">
+            <span class="dsn-id">TX&#8209;002</span>
+            <span class="dsn-body">
+              <span class="dsn-name">AsthmAI Ensemble &amp; SHAP Fairness Report</span>
+              <span class="dsn-desc"><span>6-model clinical stacking ensemble, entropy-gated GINA safety heuristics, and age/gender fairness audits across 3,402 patients.</span></span>
+            </span>
+            <span class="dsn-wave" aria-hidden="true"></span>
+            <span class="dsn-meta">
+              <span class="dsn-sig" aria-hidden="true"><i></i></span>
+              <span class="dsn-fmt">PDF &middot; 8p</span>
+            </span>
+            <span class="dsn-cta">Downlink <i>&#8594;</i></span>
+          </a>
+
+          <!-- TODO: Place OEE Star Schema report in /reports or replace -->
+          <a class="dsn-row" href="reports/oee-star-schema-report.docx" style="--sig:74%">
+            <span class="dsn-id">TX&#8209;003</span>
+            <span class="dsn-body">
+              <span class="dsn-name">Manufacturing OEE Star Schema Specification</span>
+              <span class="dsn-desc"><span>Kimball 1-Fact / 5-Dimension warehouse model, Python/Pandas ETL integrity checks, and 12 DAX KPIs over 145,728 hourly logs.</span></span>
+            </span>
+            <span class="dsn-wave" aria-hidden="true"></span>
+            <span class="dsn-meta">
+              <span class="dsn-sig" aria-hidden="true"><i></i></span>
+              <span class="dsn-fmt">DOCX</span>
+            </span>
+            <span class="dsn-cta">Downlink <i>&#8594;</i></span>
+          </a>
+
+          <!-- TODO: Place DRDO architecture snapshot in /reports or replace -->
+          <a class="dsn-row" href="reports/drdo-hyperledger-architecture.png" target="_blank" rel="noopener" style="--sig:64%">
+            <span class="dsn-id">TX&#8209;004</span>
+            <span class="dsn-body">
+              <span class="dsn-name">DRDO Hyperledger Fabric Architecture Snapshot</span>
+              <span class="dsn-desc"><span>Multi-host Docker Swarm overlay across GCP VMs (Org1/Org2), automated cryptogen MSP distribution, and CouchDB chaincode flow.</span></span>
+            </span>
+            <span class="dsn-wave" aria-hidden="true"></span>
+            <span class="dsn-meta">
+              <span class="dsn-sig" aria-hidden="true"><i></i></span>
+              <span class="dsn-fmt">IMG</span>
+            </span>
+            <span class="dsn-cta">Downlink <i>&#8594;</i></span>
+          </a>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Experience: swipeable 5-star constellations ============ -->
+    <section class="section" id="experience">
+      <h2 class="section-title reveal" data-delay="1">Experience</h2>
+
+      <div class="reveal" data-delay="2">
+        <div class="const-stage" id="const-stage" tabindex="0" role="group"
+             aria-label="Constellation of roles. Use left and right arrow keys to change formation.">
+          <svg class="const-figure-svg" id="const-fig" viewBox="0 0 400 300" aria-hidden="true"></svg>
+          <svg class="const-svg" id="const-svg" aria-hidden="true">
+            <g id="const-ties"></g>
+            <g id="const-lines"></g>
+            <g id="const-minor"></g>
+          </svg>
+          <!-- 5 glowing job stars are built by script.js -->
+        </div>
+
+        <div class="const-head">
+          <button class="const-arrow" id="const-prev" aria-label="Previous constellation">&#8592;</button>
+          <div class="const-title">
+            <p class="const-name" id="const-name">Orion</p>
+            <p class="const-sub" id="const-sub">1 of 5</p>
+          </div>
+          <button class="const-arrow" id="const-next" aria-label="Next constellation">&#8594;</button>
+        </div>
+        <div class="const-dots" id="const-dots"></div>
+      </div>
+    </section>
+
+    <!-- ============ Skills: draggable 3D rotating sphere ============ -->
+    <section class="section" id="skills">
+      <h2 class="section-title reveal" data-delay="1">Skills</h2>
+
+      <div class="skills-filters" id="skills-filters">
+        <button class="skills-filter active" data-filter="all">All</button>
+        <button class="skills-filter" data-filter="languages"><span class="filter-dot" data-cat="languages"></span>Languages</button>
+        <button class="skills-filter" data-filter="data-ai"><span class="filter-dot" data-cat="data-ai"></span>Data &amp; AI</button>
+        <button class="skills-filter" data-filter="cloud-blockchain"><span class="filter-dot" data-cat="cloud-blockchain"></span>Cloud &amp; Blockchain</button>
+        <button class="skills-filter" data-filter="web-tools"><span class="filter-dot" data-cat="web-tools"></span>Web &amp; Tools</button>
+      </div>
+
+      <div class="cloud-stage" id="cloud-stage">
+        <div class="cloud-sphere" id="cloud-sphere">
+          <!-- Languages -->
+          <span class="cloud-tag" data-cat="languages" data-weight="3">Python</span>
+          <span class="cloud-tag" data-cat="languages" data-weight="3">SQL</span>
+          <span class="cloud-tag" data-cat="languages" data-weight="2">Java</span>
+          <span class="cloud-tag" data-cat="languages" data-weight="2">JavaScript</span>
+          <span class="cloud-tag" data-cat="languages" data-weight="2">HTML/CSS</span>
+          <span class="cloud-tag" data-cat="languages" data-weight="1">C++</span>
+
+          <!-- Data & AI -->
+          <!-- TODO: Add or adjust Data & AI skills below -->
+          <span class="cloud-tag" data-cat="data-ai" data-weight="3">Pandas</span>
+          <span class="cloud-tag" data-cat="data-ai" data-weight="3">Data analysis</span>
+          <span class="cloud-tag" data-cat="data-ai" data-weight="3">Power BI &amp; DAX</span>
+          <span class="cloud-tag" data-cat="data-ai" data-weight="2">XGBoost</span>
+          <span class="cloud-tag" data-cat="data-ai" data-weight="2">LightGBM</span>
+          <span class="cloud-tag" data-cat="data-ai" data-weight="2">Scikit-learn</span>
+          <span class="cloud-tag" data-cat="data-ai" data-weight="2">SHAP (XAI)</span>
+          <span class="cloud-tag" data-cat="data-ai" data-weight="2">NumPy</span>
+          <span class="cloud-tag" data-cat="data-ai" data-weight="1">Kimball Star Schema</span>
+          <span class="cloud-tag" data-cat="data-ai" data-weight="1">ETL Pipelines</span>
+          <span class="cloud-tag" data-cat="data-ai" data-weight="1">Matplotlib &amp; Seaborn</span>
+
+          <!-- Cloud & Blockchain -->
+          <span class="cloud-tag" data-cat="cloud-blockchain" data-weight="3">AWS</span>
+          <span class="cloud-tag" data-cat="cloud-blockchain" data-weight="3">Google Cloud</span>
+          <span class="cloud-tag" data-cat="cloud-blockchain" data-weight="3">Hyperledger Fabric</span>
+          <span class="cloud-tag" data-cat="cloud-blockchain" data-weight="2">Docker Swarm</span>
+          <span class="cloud-tag" data-cat="cloud-blockchain" data-weight="1">CouchDB</span>
+
+          <!-- Web & Tools -->
+          <span class="cloud-tag" data-cat="web-tools" data-weight="3">React</span>
+          <span class="cloud-tag" data-cat="web-tools" data-weight="3">Node.js</span>
+          <span class="cloud-tag" data-cat="web-tools" data-weight="2">MongoDB</span>
+          <span class="cloud-tag" data-cat="web-tools" data-weight="2">Express</span>
+          <span class="cloud-tag" data-cat="web-tools" data-weight="3">Git/GitHub</span>
+          <span class="cloud-tag" data-cat="web-tools" data-weight="1">Astro</span>
+          <span class="cloud-tag" data-cat="web-tools" data-weight="1">MySQL</span>
+          <span class="cloud-tag" data-cat="web-tools" data-weight="1">Jupyter</span>
+        </div>
+      </div>
+      <p class="cloud-hint">Drag to spin</p>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p class="footer-meta">&copy; 2026 Kabir Roy</p>
+  </footer>
+
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+      }
+    }
+  </script>
+
+  <script src="script.js"></script>
+  <script type="module" src="sky.js"></script>
+</body>
+</html>
